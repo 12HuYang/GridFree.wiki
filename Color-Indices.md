@@ -1,11 +1,11 @@
-# LabOstu -- dark background (Default)
+### LabOstu -- dark background (Default)
 
-# NDI -- light background 
+###  NDI -- light background 
 
-# Greeness, VEG, CIVE, MExG, NDVI, NGRDI -- extract green color for crops
+### Greeness, VEG, CIVE, MExG, NDVI, NGRDI -- extract green color for crops
 
-# Band1 -- Red
+### Band1 -- the first color band of input image
 
-# Band2 -- Green 
+###  Band2 -- the second color band of input image
 
-# Band3 -- Blue
+###  Band3 -- the third color band of input image
